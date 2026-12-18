@@ -63,6 +63,6 @@ devtools::install_github('HopkinsIDD/phylosamp')
 
 This package is maintained by Elizabeth Lee ([@eclee25](https://github.com/eclee25)), Shirlee Wohl ([@shwohl](https://github.com/shwohl)), and Justin Lessler ([@jlessler](https://github.com/jlessler)).
 
-For general questions, contact Shirlee Wohl (swohl@scripps.edu), or Justin Lessler (jlessler@unc.edu).
+For general questions, contact Shirlee Wohl (swohl@bwh.harvard.edu), or Justin Lessler (jlessler@unc.edu).
 
 To report bugs or problems with documentation, please go to the [Issues](https://github.com/HopkinsIDD/phylosamp/issues) page associated with this GitHub page and click *new issue*.
