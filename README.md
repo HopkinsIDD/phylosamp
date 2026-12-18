@@ -34,7 +34,7 @@ All calculations assume a two-variant system; in other words, that there is a pa
 
 A detailed description of the VOC estimation methods can be found in:
 
-[Sample Size Calculations for Variant Surveillance in the Presence of Biological and Systematic Biases (Wohl, Lee, DiPrete, and Lessler 2022)](https://doi.org/10.1101/2021.12.30.21268453)
+[Sample Size Calculations for Variant Surveillance in the Presence of Biological and Systematic Biases (Wohl, Lee, DiPrete, and Lessler 2022)](https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(23)00132-5)
 
 ## Estimating differential transmission between groups
 
@@ -46,7 +46,7 @@ The user can specify whether they are interested in a one-sided or two-sided hyp
 
 A detailed description of the differential transmission methods can be found in:
 
-[Power and Samples Size Calculations for Testing the Ratio of Reproductive Values in Phylogenetic Samples (D'Agostino McGowan, Wohl, and Lessler 2023)](https://doi.org/10.48550/arXiv.2305.12184)
+[Power and Samples Size Calculations for Testing the Ratio of Reproductive Values in Phylogenetic Samples (D'Agostino McGowan, Wohl, and Lessler 2023)](https://academic.oup.com/aje/article/194/8/2367/7817940)
 
 
 ## Installation
